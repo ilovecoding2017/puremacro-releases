@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19",
+  "providers": {
+    "GEMINI": {
+      "text": [
+        "gemini-3.5-flash-lite",
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash",
+        "gemini-3.1-flash-lite"
+      ],
+      "photo": [
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite"
+      ],
+      "photoWithBackup": [
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash"
+      ]
+    },
+    "GROQ": {
+      "text": [
+        "qwen/qwen3.8-27b",
+        "llama-3.3-70b-versatile"
+      ],
+      "photo": [
+        "qwen/qwen3.8-27b"
+      ]
+    },
+    "OPENAI": {
+      "text": [
+        "gpt-6-luna"
+      ],
+      "photo": [
+        "gpt-6-luna"
+      ]
+    },
+    "CLAUDE": {
+      "text": [
+        "claude-haiku-4-5-20251001",
+        "claude-3-5-haiku-latest",
+        "claude-3-5-sonnet-latest"
+      ],
+      "photo": [
+        "claude-haiku-4-5-20251001",
+        "claude-3-5-haiku-latest",
+        "claude-3-5-sonnet-latest"
+      ]
+    }
+  }
+}
